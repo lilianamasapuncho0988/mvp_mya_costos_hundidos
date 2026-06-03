@@ -1,0 +1,81 @@
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M&A Economistas | ¿Seguir o cerrar? Análisis de costos hundidos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="assets/logo.png" alt="M&A Economistas" width="50">
+            <span>M&A Economistas Asociados</span>
+        </div>
+        <nav>
+            <a href="#problema">El problema</a>
+            <a href="#solucion">Solución</a>
+            <a href="#demo">Análisis gratis</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>¿Tu negocio pierde plata pero <span class="accent">no te animas a cerrar?</span></h1>
+        <p>Te mostramos la verdad detrás de los <strong>costos hundidos</strong>. Aprende a ignorar el dinero ya perdido y decide con números reales.</p>
+        <button id="ctaButton">Quiero mi análisis →</button>
+    </section>
+
+    <section id="problema" class="explicacion">
+        <h2>La trampa psicológica que te hace perder más dinero</h2>
+        <div class="ejemplo">
+            <div class="cuadro">
+                <h3>❌ Pensamiento común</h3>
+                <p>"Ya invertí $20.000 en remodelación y equipos. Si cierro, pierdo todo eso. Mejor sigo un mes más."</p>
+            </div>
+            <div class="cuadro">
+                <h3>✅ Visión económica (costos hundidos)</h3>
+                <p>"Esos $20.000 ya se perdieron, no vuelven. Lo único que importa son los costos futuros: si los ingresos no cubren alquiler, luz y sueldos, <strong>cierra YA</strong>."</p>
+            </div>
+        </div>
+        <p class="nota">📉 El costo hundido es todo gasto pasado que no se puede recuperar. Un economista te enseña a ignorarlo para no seguir arrojando dinero.</p>
+    </section>
+
+    <section id="solucion" class="beneficios">
+        <h2>¿Qué ganas con nuestro análisis?</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>🧠 Dejas el orgullo</h3>
+                <p>Decisiones basadas en datos, no en apego emocional.</p>
+            </div>
+            <div class="card">
+                <h3>💸 Detienes la hemorragia</h3>
+                <p>Identificas cuándo es mejor cerrar y empezar de nuevo.</p>
+            </div>
+            <div class="card">
+                <h3>📈 Plan de acción</h3>
+                <p>Si decides cerrar, te ayudamos a reinvertir el capital restante en algo rentable.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="demo" class="form-section">
+        <h2>Simula tu caso sin compromiso</h2>
+        <p>Déjanos tus datos y te enviamos un informe personalizado: ¿seguir o cerrar?</p>
+        <form id="leadForm">
+            <input type="text" id="name" placeholder="Tu nombre" required>
+            <input type="text" id="negocio" placeholder="Tipo de negocio" required>
+            <input type="text" id="inversion" placeholder="Inversión hundida (ej: 20000)" required>
+            <input type="email" id="email" placeholder="Tu correo" required>
+            <button type="submit">Solicitar análisis →</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+
+    <footer>
+        <p>© 2025 M&A Economistas Asociados | Decisiones económicas sin trampas psicológicas.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

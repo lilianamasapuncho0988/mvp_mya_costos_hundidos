@@ -1,0 +1,205 @@
+css
+:root {
+    --verde: #2E7D32;
+    --morado: #6A1B9A;
+    --azul: #1565C0;
+    --fondo-claro: #F5F5F5;
+    --texto-oscuro: #212121;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+    background: var(--fondo-claro);
+    color: var(--texto-oscuro);
+    line-height: 1.5;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: white;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--azul);
+}
+
+nav a {
+    margin-left: 1.5rem;
+    text-decoration: none;
+    color: var(--texto-oscuro);
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: var(--morado);
+}
+
+.hero {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: linear-gradient(135deg, #ffffff 0%, #e0e0e0 100%);
+    border-radius: 0 0 30px 30px;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.accent {
+    background: var(--verde);
+    color: white;
+    padding: 0.2rem 0.5rem;
+    border-radius: 30px;
+    display: inline-block;
+}
+
+button {
+    background: var(--azul);
+    border: none;
+    color: white;
+    padding: 0.8rem 1.8rem;
+    border-radius: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+    margin-top: 1rem;
+}
+
+button:hover {
+    background: var(--morado);
+    transform: scale(1.02);
+}
+
+.explicacion, .beneficios, .form-section {
+    padding: 2rem 1rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.explicacion h2, .beneficios h2, .form-section h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: var(--azul);
+}
+
+.ejemplo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.cuadro {
+    background: white;
+    border-radius: 20px;
+    padding: 1.5rem;
+    width: 280px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-left: 8px solid var(--verde);
+}
+
+.nota {
+    text-align: center;
+    background: #e8eaf6;
+    padding: 0.8rem;
+    border-radius: 30px;
+    margin-top: 1rem;
+    color: var(--morado);
+    font-weight: 500;
+}
+
+.beneficios {
+    background: white;
+    margin-top: 1rem;
+    border-radius: 30px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: var(--fondo-claro);
+    border-radius: 20px;
+    padding: 1.5rem;
+    width: 240px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: all 0.2s;
+    border-top: 4px solid var(--morado);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: var(--azul);
+    margin-bottom: 0.5rem;
+}
+
+.form-section {
+    background: white;
+    border-radius: 30px;
+    margin: 2rem auto;
+    width: 90%;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    text-align: center;
+    padding: 2rem;
+}
+
+.form-section input {
+    padding: 0.7rem;
+    margin: 0.5rem;
+    border-radius: 30px;
+    border: 1px solid #ccc;
+    width: 240px;
+    font-size: 1rem;
+}
+
+footer {
+    background: var(--azul);
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+#formMessage {
+    margin-top: 1rem;
+    font-weight: bold;
+    color: var(--verde);
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .hero h1 {
+        font-size: 1.6rem;
+    }
+}
